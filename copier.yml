@@ -1,0 +1,20 @@
+# Copier-Konfiguration: https://copier.readthedocs.io
+# Neu:  copier copy gh:hsunaik-tech/solo-project-template ./mein-projekt
+# Update: copier update   (3-Wege-Merge, eigene Änderungen bleiben erhalten)
+
+_subdirectory: template
+
+project_name:
+  type: str
+  help: Projektname (z. B. mein-projekt)
+
+project_description:
+  type: str
+  help: Kurzbeschreibung in einem Satz
+  default: ""
+
+# Dateien, die beim Update nicht überschrieben werden sollen,
+# weil sie projektspezifisch befüllt werden.
+_skip_if_exists:
+  - AGENTS.md
+  - .env.example
