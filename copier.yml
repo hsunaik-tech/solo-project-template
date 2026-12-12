@@ -3,6 +3,8 @@
 # Update: copier update   (3-Wege-Merge, eigene Änderungen bleiben erhalten)
 
 _subdirectory: template
+_answers_file: .copier-answers.yml
+_min_copier_version: "9.0.0"
 
 project_name:
   type: str
